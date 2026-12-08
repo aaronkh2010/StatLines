@@ -1,0 +1,789 @@
+{
+ "date": "2026-12-08",
+ "nba": [
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Home game · 2005-06",
+   "stats": [
+    {
+     "label": "PTS",
+     "value": "81"
+    },
+    {
+     "label": "FG",
+     "value": "28-46"
+    },
+    {
+     "label": "3PT",
+     "value": "7-13"
+    },
+    {
+     "label": "FT",
+     "value": "18-20"
+    },
+    {
+     "label": "REB",
+     "value": "6"
+    },
+    {
+     "label": "AST",
+     "value": "2"
+    },
+    {
+     "label": "STL",
+     "value": "3"
+    },
+    {
+     "label": "BLK",
+     "value": "1"
+    },
+    {
+     "label": "MIN",
+     "value": "42"
+    }
+   ],
+   "hints": "=0lIuIkLLBSZyFGIzxWYpRXaulGIzlGSiACLi4ycyV2ahxEIzVGbldmbBBycvxEIlhGdgI3bmBCZllXYsBHIlhkIgwiIuMncvRHchJFIvRnbvJ3bUBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "Tu8fnuyVKiiHkiQizMghpA==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "15361f5fea742b77f496e4d201dc0443",
+      "c": "2yp1zuRDJKtw9fM8hpSRA4jmHea04gObI2zUwRMBxOhea3ZQu7M1rVVQUd3jcFxqQ0GkdAnfl7/x5k36IYR8aF04EoF4JaTWF9CqlgG8N3VRzR9spl9W"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Home game · 2001-02",
+   "stats": [
+    {
+     "label": "PTS",
+     "value": "51"
+    },
+    {
+     "label": "FG",
+     "value": "21-38"
+    },
+    {
+     "label": "3PT",
+     "value": "0-2"
+    },
+    {
+     "label": "FT",
+     "value": "9-10"
+    },
+    {
+     "label": "REB",
+     "value": "7"
+    },
+    {
+     "label": "AST",
+     "value": "4"
+    },
+    {
+     "label": "STL",
+     "value": "3"
+    },
+    {
+     "label": "BLK",
+     "value": "0"
+    },
+    {
+     "label": "MIN",
+     "value": "38"
+    }
+   ],
+   "hints": "==QXi4iSu0EIlJXYgMHbhlGdp5WagMXaIJCIsIiLzRmchpXaXBibvR3ZulGazF2VgUGa0BicvZGIkVWehxGcgUGSiACLi4yc0Vmby9GSgUGd09GbyFGaDBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "zfqCIOiNxHwF+p8sMIe1QQ==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "10ebb3f5ed732d1c163ba93f6b9d313a",
+      "c": "YcK01zhhiSzUZakmGB2ivLoIcC+ZpkiJSKSfsMSusWYynvop2/YIn+9qGZbUraAZuQ+C4xmxIMRxhH/vkaKuBan5tc+XGn8/VmfKD5/+N5jawkol/IJBKMzDAA=="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 72 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "value": "16.4"
+    },
+    {
+     "label": "RPG",
+     "value": "8.6"
+    },
+    {
+     "label": "APG",
+     "value": "3.3"
+    },
+    {
+     "label": "SPG",
+     "value": "1.4"
+    },
+    {
+     "label": "BPG",
+     "value": "2.9"
+    },
+    {
+     "label": "FG%",
+     "value": "43.9"
+    },
+    {
+     "label": "3P%",
+     "value": "25.0"
+    },
+    {
+     "label": "FT%",
+     "value": "69.3"
+    }
+   ],
+   "hints": "dJiLT5iSgUmchBycsFWa0lmbpBycphkIgwiIuM3a3FGSgEGduFGb0FEIlhGdgI3bmBCZllXYsBHIlhkIgwiIuQDMwIDIulGI0VnYlRGIBJkTgMXaoBSZkFWbg8Ga3BCZyF2dy9mZgIXZ39GcgEGIzdSZIJyW",
+   "lock": {
+    "salt": "8uqOAbiDY/2L/b14buIYvQ==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "84abe06f78762ffbdc915711eeb61073",
+      "c": "0VaGXMKq2JfLwEJWT/BO/EYGGierL1p5PgzLTPqJnmDsvTMQilgGApIr3AeS7nC4JrbTuP919s+EmFeyN+Y="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 81 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "value": "13.7"
+    },
+    {
+     "label": "RPG",
+     "value": "4.4"
+    },
+    {
+     "label": "APG",
+     "value": "9.8"
+    },
+    {
+     "label": "SPG",
+     "value": "2.3"
+    },
+    {
+     "label": "BPG",
+     "value": "0.1"
+    },
+    {
+     "label": "FG%",
+     "value": "50.8"
+    },
+    {
+     "label": "3P%",
+     "value": "21.3"
+    },
+    {
+     "label": "FT%",
+     "value": "62.1"
+    }
+   ],
+   "hints": "=0lIuIlLSBSZyFGIzxWYpRXaulGIzlGSiACLi4ycjlGdsV2Qg42b0N3bCBSZoRHIy9mZgQWZ5FGbwBSZIJCIsIiL2ADMyAibpBCd1JWZkBSQC5EIzlGagUGZh1GIvh2dgQmchV3ZgQnbp9GcgEGIzdSZIJyW",
+   "lock": {
+    "salt": "xFFz9YK4IONhlbRUuS+IBg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "5390516244f7ab4c5515e0c3a7d18912",
+      "c": "0KZAKkiWZ5F34GEA7V+2TERqmRYn9spwJOd27GULxDADKL9VwcaYyXzJHUx0LgLAsbbafAbiQ4Bl5Uxzhe2kWA=="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Wild Card · Playoff Game",
+   "context": "Playoffs · Home game · 2022-23",
+   "stats": [
+    {
+     "label": "PTS",
+     "value": "56"
+    },
+    {
+     "label": "FG",
+     "value": "19-28"
+    },
+    {
+     "label": "3PT",
+     "value": "3-8"
+    },
+    {
+     "label": "FT",
+     "value": "15-18"
+    },
+    {
+     "label": "REB",
+     "value": "9"
+    },
+    {
+     "label": "AST",
+     "value": "2"
+    },
+    {
+     "label": "STL",
+     "value": "0"
+    },
+    {
+     "label": "BLK",
+     "value": "1"
+    },
+    {
+     "label": "MIN",
+     "value": "41"
+    }
+   ],
+   "hints": "dJiLC5iSgUmchBycsFWa0lmbpBycphkIgwiIuQXYlhEIp1WYp1EIlhGdgI3bmBCZllXYsBHIlhkIgwiIuM3ajVnQgUWZrVXY3xWaNBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "Tcf0mSIcRmZBrbWHKgooeg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "5e4bba7cf8af92239abdc656c83c47ea",
+      "c": "5gpCLbb76PXtoPdbwiRYgYa5nRqC2j4WYABDh/8/cpqQ+mggtX9o93l5oZhBSOxIdDvK69A+bnbka/nCVb+oX55SDfQ9MsWwaL3Hgd9nH+Rgwx+5tqqVsSr4DeY="
+     },
+     {
+      "h": "3e75859ab7c1caa23a6b5097f7ac9c41",
+      "c": "ogNcdoZ+E5PXORnO0ie+T1gFhiOmBu/csIAomuneYuIFOe7sTSohcQwe/M4rh3pCEQ5YR+yjFVThBNRgSP+3/kZYP0yYSoSkYIPC1Vm8NSPjaosBhJJGL77faAI="
+     }
+    ]
+   }
+  }
+ ],
+ "mlb": [
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Road game · 2014",
+   "stats": [
+    {
+     "label": "AB",
+     "value": "5"
+    },
+    {
+     "label": "H",
+     "value": "5"
+    },
+    {
+     "label": "HR",
+     "value": "3"
+    },
+    {
+     "label": "2B",
+     "value": "1"
+    },
+    {
+     "label": "TB",
+     "value": "15"
+    },
+    {
+     "label": "RBI",
+     "value": "9"
+    },
+    {
+     "label": "R",
+     "value": "3"
+    },
+    {
+     "label": "BB",
+     "value": "0"
+    }
+   ],
+   "hints": "=0lIuMkLMBSZyFGIzxWYpRXaulGIzlGSiACLi4ycuFWak5WSgQmbhxWZ2VGbDBSZoRHIy9mZgQWZ5FGbwBSZIJCIsIiLzJXZn5WYSBychhXZUBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "przkIq7i58FPq6b+EvX0JA==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "27a1126b4049f9f2db8b14cde5d2d2bc",
+      "c": "CBFlzr9ucQPfpt3YztEQSkxotz/u5xRNyiX/aTsKERFjR6g/vwrllYej3C9xw3z14FfsRV3rebCDqqYksja5VyoayMDrarM5Qp2O"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Home game · 1999",
+   "stats": [
+    {
+     "label": "AB",
+     "value": "4"
+    },
+    {
+     "label": "H",
+     "value": "3"
+    },
+    {
+     "label": "HR",
+     "value": "3"
+    },
+    {
+     "label": "2B",
+     "value": "0"
+    },
+    {
+     "label": "TB",
+     "value": "12"
+    },
+    {
+     "label": "RBI",
+     "value": "10"
+    },
+    {
+     "label": "R",
+     "value": "3"
+    },
+    {
+     "label": "BB",
+     "value": "1"
+    }
+   ],
+   "hints": "=0lIuckLOBSZyFGIzxWYpRXaulGIzlGSiACLi4CevNFIkVmUg42b0N3bCBSZoRHIy9mZgQWZ5FGbwBSZIJCIsIiLzJXZulmch1EIlxGd0FWZTBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "Wk7KKjxUR0ECE/m4Wx9qZA==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "78ae12a3b4daf2b960e1e79b70c60291",
+      "c": "l3a4+NRYexJt6gxLwd3uNB0jcoJMpZzj+ePmi/ZpWWqpFPXtRbqtnQ+fwYUqxfMj7v2MmWL4HFiXD5TqPpyAueLkfCTBJ47s4IqHelKmniAl"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 162 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "value": ".280"
+    },
+    {
+     "label": "HR",
+     "value": "45"
+    },
+    {
+     "label": "RBI",
+     "value": "107"
+    },
+    {
+     "label": "R",
+     "value": "119"
+    },
+    {
+     "label": "SB",
+     "value": "41"
+    },
+    {
+     "label": "OBP",
+     "value": ".372"
+    },
+    {
+     "label": "SLG",
+     "value": ".570"
+    },
+    {
+     "label": "OPS",
+     "value": ".942"
+    }
+   ],
+   "hints": "=0lIuMkLQBSZyFGIzxWYpRXaulGIzlGSiACLi4yciV3Qg82ZhNWaoNEIlhGdgI3bmBCZllXYsBHIlhkIgwiIu42bzFWZzBCdhhGdgMnb1JHIl12boBibpBycy9mah1GIlhGdgQWZsBSZIJyW",
+   "lock": {
+    "salt": "gBl4g0JOJUejOVX7h0SHBQ==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "f78b392f70b6f3a0dcefef886c9f4208",
+      "c": "4Zd6PSiMiCkVUJqlP6KgDyoEBhBm6zvs4YdeHTIcEqcI3pbFl0Xr5j80VB46DZa8qJ4JJdwInDFYj+S4bTFTI2HDUA=="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 161 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "value": ".330"
+    },
+    {
+     "label": "HR",
+     "value": "44"
+    },
+    {
+     "label": "RBI",
+     "value": "139"
+    },
+    {
+     "label": "R",
+     "value": "109"
+    },
+    {
+     "label": "SB",
+     "value": "4"
+    },
+    {
+     "label": "OBP",
+     "value": ".393"
+    },
+    {
+     "label": "SLG",
+     "value": ".606"
+    },
+    {
+     "label": "OPS",
+     "value": ".999"
+    }
+   ],
+   "hints": "==QXi4yQu0EIlJXYgMHbhlGdp5WagMXaIJCIsIiLzJXZnlGVgQXavJHdlREIlhGdgI3bmBCZllXYsBHIlhkIgwiIu42bzFWZzBCdhhGdgMnb1JHIl12boBibpBycy9mah1GIlhGdgQWZsBSZIJyW",
+   "lock": {
+    "salt": "jFq2ISB3+zAHHKWKx4GBQw==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "c1b1fcad49b9d4db8c538a83efb60f2a",
+      "c": "dZww6RA0COhzvTfsSNJ4rzXUVYYFO/ncoSwUxC8hMfcLXczTtJB11fBJSehmZOc+/YhA5PXsZYDSxQf4sUUNxA=="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Wild Card · Postseason Run",
+   "context": "1996 Postseason · 5 appearances",
+   "stats": [
+    {
+     "label": "W-L",
+     "value": "4-1"
+    },
+    {
+     "label": "ERA",
+     "value": "0.95"
+    },
+    {
+     "label": "IP",
+     "value": "38.0"
+    },
+    {
+     "label": "K",
+     "value": "33"
+    },
+    {
+     "label": "WHIP",
+     "value": "0.92"
+    },
+    {
+     "label": "SV",
+     "value": "0"
+    }
+   ],
+   "hints": "=0lIuMlLKBSZyFGIzxWYpRXaulGIzlGSiACLi4yclZXYyJEIhRnbhxGdBBSZoRHIy9mZgQWZoNGdpBHIlhkIgwiIuE0UVBibpBiby9mYgMXY3BCZuFGI4gTOxAibpBCZlRXdiVGZg8Ga3Biclh2Y0lGcgEGIzdSZIJyW",
+   "lock": {
+    "salt": "q2rN7qgZ9/E3pCRPnNRUTg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "37c9734dbaa612078736abcd15316069",
+      "c": "V7HDeUKKnDvb4hz7RA3l+ylPC3GU7BdJwsApWVw0imlN9BquhLT3YUXHOAOOD6ECVoV25u2QGzO2CU9In2GX22wVe6cmaeDk"
+     }
+    ]
+   }
+  }
+ ],
+ "nfl": [
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Week 14 · Road game · 2014",
+   "stats": [
+    {
+     "label": "REC",
+     "value": "11"
+    },
+    {
+     "label": "TGT",
+     "value": "17"
+    },
+    {
+     "label": "REC YDS",
+     "value": "259"
+    },
+    {
+     "label": "YPR",
+     "value": "23.5"
+    },
+    {
+     "label": "REC TD",
+     "value": "1"
+    }
+   ],
+   "hints": "==QXi4iSuoEIlJXYgMHbhlGdp5WagMXaIJCIsIiLz52bjxWYGBSY05WYsRXQgUGa0BicvZGIkVWehxGcgUGSiACLi4ycyV2ajFGUgkXYCBiblVmcHBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "74ovKg61A2PwQEEM2W5SCQ==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "0d70d7e1318b9f86043f05afa33ac998",
+      "c": "OgKqd+4vcVVEAC1UtQjnOQngL8t6eolBmyAE2umrCWiiq0hT0eBvM8CoIB0o5Iv9jiAFcKUZDhrotdAfEtz7G2Mlxbc8ymv5hcc="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Week 12 · Home game · 2000",
+   "stats": [
+    {
+     "label": "C/ATT",
+     "value": "36/58"
+    },
+    {
+     "label": "PASS YDS",
+     "value": "462"
+    },
+    {
+     "label": "PASS TD",
+     "value": "5"
+    },
+    {
+     "label": "INT",
+     "value": "4"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "-4"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "0"
+    }
+   ],
+   "hints": "dJiLG5yRgUmchBycsFWa0lmbpBycphkIgwiIuM3bj52byJEIyVmduVGRgUGa0BicvZGIkVWehxGcgUGSiACLi4ycyV2ZyFGaDByclxWZn5WQgM3bMBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "lfmmGTn158jJyFIUkXnvzg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "e48fba073058df10253e404217ed25ff",
+      "c": "PfNpq78+vzwCEmbMKZqFsZn0vVjDz5mSTRdr19Zvq+pvJ/HY+vr8Md3ujB72h//hd9ksKT6zwn8+zaEsg77mR3L0k4VuxXQo+cTh+naUPME="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 16 games",
+   "stats": [
+    {
+     "label": "GP",
+     "value": "16"
+    },
+    {
+     "label": "C/ATT",
+     "value": "398/578"
+    },
+    {
+     "label": "PASS YDS",
+     "value": "4,806"
+    },
+    {
+     "label": "PASS TD",
+     "value": "50"
+    },
+    {
+     "label": "INT",
+     "value": "8"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "98"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "2"
+    }
+   ],
+   "hints": "==QXi4iQuQFIlJXYgMHbhlGdp5WagMXaIJCIsIiLzR3bpJHdhBFIk5WYsdmbFBydl5EIlhGdgI3bmBCZllXYsBHIlhkIgwiIuADMwIDIulGIrNWawBCZuV3by1Ca0ZDIhBychdHIk5WYg4WYnlGajlWTgQXYgwGbhJGIldWZsx2bjBCZllXYsBHIvh2dgs2YhJmclRnchVXcgEGIzdSZIJyW",
+   "lock": {
+    "salt": "OyDHV0lNFZ5RuIqUhe3rZA==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "87f89f52d65037b71e77585e9b16a2c6",
+      "c": "B7zSFMZc8yN0eKd/uX1Uqqtzo2pgJO8jlEMicHrVP53z4Cfasi7qTRYuOMUPIL1NZ/rDz0nijzobfY88hd6Lr1o="
+     }
+    ]
+   }
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 16 games",
+   "stats": [
+    {
+     "label": "GP",
+     "value": "16"
+    },
+    {
+     "label": "CAR",
+     "value": "372"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "1,683"
+    },
+    {
+     "label": "YPC",
+     "value": "4.5"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "14"
+    },
+    {
+     "label": "REC",
+     "value": "79"
+    },
+    {
+     "label": "REC YDS",
+     "value": "489"
+    }
+   ],
+   "hints": "dJiLU5CTgUmchBycsFWa0lmbpBycphkIgwiIuMncldmchh2QgMXZsV2ZuFEIz9GTgUGa0BicvZGIkVWehxGcgUGSiACLi4SMwAjMg4Wags2YpBHIk5WdvJXL0NXMgEGIzF2dgQmbhBSVDRFI0FGIsxWYiBSZnVGbs92YgQWZ5FGbwBybodHIrNWYiByZulmbuVncgEGIzdSZIJyW",
+   "lock": {
+    "salt": "JCuPEk6Wk8071lXlbZNdPg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "e9241aec28c62d5a21ae136fa5d29ebd",
+      "c": "ByoLkjAmKydQwb82P/4WwMnk6WD4j4uICRT8da+L2pteNAHVyU5VDjH67kBTaRhpmM/8mke1Ejon4f+84p7M9gcYQLdw0+u0bmgp"
+     }
+    ]
+   }
+  },
+  {
+   "type": "Wild Card · Postseason Run",
+   "context": "2024 Postseason · 4 games",
+   "stats": [
+    {
+     "label": "GP",
+     "value": "4"
+    },
+    {
+     "label": "CAR",
+     "value": "34"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "194"
+    },
+    {
+     "label": "YPC",
+     "value": "5.7"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "5"
+    },
+    {
+     "label": "REC",
+     "value": "0"
+    },
+    {
+     "label": "REC YDS",
+     "value": "0"
+    }
+   ],
+   "hints": "dJiLI5iSgUmchBycsFWa0lmbpBycphkIgwiIuMXZsdWYFBSYphGcsVGZhxWaoBFIlhGdgI3bmBCZllXYsBHIlhkIgwiIuAjMwIDIulGIrNWawBCZuV3by1CZuJDIhBychdHIk5WYgEWbhJWYsFEI7EWbvhWYst2TgQXYgwGbhJGIldWZsx2bjBCZllXYsBHIvh2dgs2YhJmclRnchVXcgEGIzdSZIJyW",
+   "lock": {
+    "salt": "AAp7Y/hWs6/dD80HFJs7Mg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "22e21ddf9c2912e6ecca511c49470f0e",
+      "c": "fYsTm8X/oz3lEL4tny6seXe5Ikg4o49zv0S1NOinIwy2/tMcPsica1tnxNtOxO6CXCH7eTbve5AM7vsaGODuZst6RRhoSnMN7y06JyT+wk2nIPeacIkO2pNqcFh8jpiWm8PQd8no"
+     }
+    ]
+   }
+  }
+ ],
+ "previous": {
+  "date": "2026-12-07",
+  "nba": [
+   {
+    "answer": "LaMarcus Aldridge",
+    "reveal": "Jan 10, 2019 · vs. Oklahoma City Thunder · W 154-147 2OT"
+   },
+   {
+    "answer": "Yao Ming",
+    "reveal": "Feb 22, 2004 · vs. Atlanta Hawks · W 123-121 3OT"
+   },
+   {
+    "answer": "Cade Cunningham",
+    "reveal": "2025-26 · Detroit Pistons"
+   },
+   {
+    "answer": "Jaylen Brown",
+    "reveal": "2025-26 · Boston Celtics"
+   },
+   {
+    "answer": "Shawn Marion",
+    "reveal": "May 16, 2006 · vs. LA Clippers · W 125-118 2OT"
+   }
+  ],
+  "mlb": [
+   {
+    "answer": "Alex Bregman",
+    "reveal": "Aug 18, 2022 · @ Chicago White Sox"
+   },
+   {
+    "answer": "Kevin Brown",
+    "reveal": "Jun 10, 1997 · @ San Francisco Giants · No-hitter"
+   },
+   {
+    "answer": "Mike Trout",
+    "reveal": "2018 · Los Angeles Angels"
+   },
+   {
+    "answer": "Todd Helton",
+    "reveal": "2004 · Colorado Rockies"
+   },
+   {
+    "answer": "Andre Ethier",
+    "reveal": "2009 Postseason · Los Angeles Dodgers"
+   }
+  ],
+  "nfl": [
+   {
+    "answer": "Derek Carr",
+    "reveal": "2016 Week 8 · @ Tampa Bay Buccaneers"
+   },
+   {
+    "answer": "Willie Parker",
+    "reveal": "2006 Week 14 · vs. Cleveland Browns"
+   },
+   {
+    "answer": "Josh Jacobs",
+    "reveal": "2022 · Las Vegas Raiders"
+   },
+   {
+    "answer": "Clinton Portis",
+    "reveal": "2005 · Washington Redskins"
+   },
+   {
+    "answer": "Arian Foster",
+    "reveal": "2011 Divisional Round · @ Baltimore Ravens"
+   }
+  ]
+ }
+}
