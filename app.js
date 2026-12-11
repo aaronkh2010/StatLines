@@ -274,8 +274,8 @@
         <div class="font-mono text-2xl font-bold text-amber-300 mt-0.5">${escapeHtml(s.value)}</div>
       </div>`).join('');
 
-    // Hints: one revealed per wrong guess
-    const revealed = puzzle.hints.slice(0, Math.min(wrong, puzzle.hints.length));
+    // Hints: one revealed per wrong guess, up to 2
+    const revealed = puzzle.hints.slice(0, Math.min(wrong, MAX_STRIKES - 1)); // the 3rd miss ends the stage, so no hint 3
     el.hints.innerHTML = revealed.map((h, k) => `
       <div class="fade-in flex gap-3 items-start rounded-lg border border-amber-400/20 bg-amber-400/5 px-3 py-2 text-sm">
         <span class="font-mono text-[10px] mt-0.5 px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-300">HINT ${k + 1}</span>
