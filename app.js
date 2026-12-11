@@ -6,7 +6,7 @@
 
   const SPORT_ORDER = ['nba', 'mlb', 'nfl'];
   const STAGES_PER_SPORT = 5;
-  const MAX_STRIKES = 3; // wrong guesses allowed per SPORT, shared across its 5 stages
+  const MAX_STRIKES = 3; // wrong guesses allowed per STAGE; each one unlocks a hint
   const TOTAL_STAGES = SPORT_ORDER.length * STAGES_PER_SPORT;
   const WIN_THRESHOLD = 12;
   const STAGE_NAMES = ['Stage 1', 'Stage 2', 'Stage 3', 'Stage 4', 'Stage 5'];
@@ -107,7 +107,19 @@
       const raw = store.get(storageKey(sport));
       if (raw) {
         const p = JSON.parse(raw);
-        if (p && Array.isArray(p.stages) && p.stages.length === STAGES_PER_SPORT) return p;
+        if (p && Array.isArray(p.stages) && p.stages.length === STAGES_PER_SPORT) {
+          // Saves from when strikes were shared per sport: reopen stages that were
+          // skipped or struck out with fewer than 3 misses on that stage.
+          p.stages.forEach((s) => {
+            if (s.skipped || (s.status === 'failed' && wrongCount(s) < MAX_STRIKES)) {
+              s.status = 'pending';
+              delete s.skipped;
+            }
+          });
+          const open = p.stages.findIndex((s) => !isDone(s));
+          if (open !== -1 && open < p.stageIndex) p.stageIndex = open;
+          return p;
+        }
       }
     } catch (_) { /* corrupted -> reset */ }
     return freshProgress();
@@ -118,8 +130,7 @@
   };
 
   const wrongCount = (stage) => stage.guesses.filter((g) => !g.correct).length;
-  const sportStrikes = (sport) => progress[sport].stages.reduce((n, s) => n + wrongCount(s), 0);
-  const strikesLeft = (sport) => Math.max(0, MAX_STRIKES - sportStrikes(sport));
+  const strikesLeft = (stage) => Math.max(0, MAX_STRIKES - wrongCount(stage));
   const isDone = (stage) => stage.status === 'solved' || stage.status === 'failed';
   const sportSolved = (sport) => progress[sport].stages.filter((s) => s.status === 'solved').length;
   const sportComplete = (sport) => progress[sport].stages.every(isDone);
@@ -210,7 +221,7 @@
       const ring = i === viewing ? `ring-2 ring-offset-2 ring-offset-[#0b0f17] ${a.ring}` : '';
       b.className = `w-11 h-11 rounded-full border flex items-center justify-center transition ${cls} ${ring} ${reachable ? 'hover:scale-105' : 'opacity-50 cursor-not-allowed'}`;
       b.innerHTML = face;
-      b.title = `${STAGE_NAMES[i]}${stage.status === 'pending' ? '' : ' · ' + (stage.status === 'solved' ? 'Solved' : stage.skipped ? 'Not reached' : 'Strike Out')}`;
+      b.title = `${STAGE_NAMES[i]}${stage.status === 'pending' ? '' : ' · ' + (stage.status === 'solved' ? 'Solved' : 'Strike Out')}`;
       b.addEventListener('click', () => { if (reachable) { viewIndex[activeSport] = i; renderGame(); } });
       el.stagePills.appendChild(b);
     });
@@ -218,7 +229,8 @@
 
   function renderStrikes() {
     const ball = sportMeta(activeSport).ball;
-    const used = Math.min(sportStrikes(activeSport), MAX_STRIKES);
+    const p = progress[activeSport];
+    const used = Math.min(wrongCount(p.stages[viewIndex[activeSport]]), MAX_STRIKES);
     el.strikes.innerHTML = '';
     for (let k = 0; k < MAX_STRIKES; k++) {
       const span = document.createElement('span');
@@ -268,20 +280,20 @@
       <div class="fade-in flex gap-3 items-start rounded-lg border border-amber-400/20 bg-amber-400/5 px-3 py-2 text-sm">
         <span class="font-mono text-[10px] mt-0.5 px-1.5 py-0.5 rounded bg-amber-400/20 text-amber-300">HINT ${k + 1}</span>
         <span class="text-slate-200">${escapeHtml(h)}</span>
-      </div>`).join('') || (done ? '' : `<p class="text-xs text-slate-500">Each wrong guess costs one of your ${meta.name} strikes and unlocks a hint.</p>`);
+      </div>`).join('') || (done ? '' : `<p class="text-xs text-slate-500">3 strikes on this stage. Each wrong guess unlocks a hint.</p>`);
 
     // Result banner
     if (done) {
       const solved = stage.status === 'solved';
+      const shown = solved ? stage.unlocked : puzzle.out;
       el.resultBanner.className = `mt-5 rounded-xl border px-4 py-3 fade-in ${solved ? 'border-emerald-400/40 bg-emerald-500/10' : 'border-red-500/40 bg-red-500/10'}`;
       el.resultBanner.innerHTML = `
         <div class="font-display text-2xl tracking-wider ${solved ? 'text-emerald-300' : 'text-red-300'}">
-          ${solved ? `${meta.ball} SOLVED${wrong === 0 ? ' — FIRST TRY!' : ''}` : stage.skipped ? '🔴 NOT REACHED' : '🔴 STRIKE OUT'}
+          ${solved ? `${meta.ball} SOLVED${wrong === 0 ? ' — FIRST TRY!' : ''}` : '🔴 STRIKE OUT'}
         </div>
-        ${!solved ? `<div class="text-xs text-red-200/80 mt-0.5">${stage.skipped ? `${escapeHtml(meta.name)} ran out of strikes before this stage.` : `That was your 3rd ${escapeHtml(meta.name)} strike — the rest of this sport counts as strikeouts.`}</div>` : ''}
-        ${solved && stage.unlocked ? `<div class="text-sm text-slate-200 mt-0.5"><strong>${escapeHtml(stage.unlocked.answer)}</strong></div>
-        ${stage.unlocked.reveal ? `<div class="text-xs text-slate-400 mt-0.5">${escapeHtml(stage.unlocked.reveal)}</div>` : ''}`
-        : !solved ? `<div class="text-sm text-slate-300 mt-1">The answer unlocks tomorrow under <em>Yesterday's answers</em>.</div>` : ''}`;
+        ${shown ? `<div class="text-sm text-slate-200 mt-0.5">${solved ? '' : 'The answer was '}<strong>${escapeHtml(shown.answer)}</strong></div>
+        ${shown.reveal ? `<div class="text-xs text-slate-400 mt-0.5">${escapeHtml(shown.reveal)}</div>` : ''}`
+        : !solved ? `<div class="text-sm text-slate-300 mt-1">The answer appears tomorrow under <em>Yesterday's answers</em>.</div>` : ''}`;
     } else {
       el.resultBanner.className = 'hidden';
       el.resultBanner.innerHTML = '';
@@ -291,7 +303,7 @@
     el.guessForm.classList.toggle('hidden', done);
     el.guessInput.disabled = done;
     el.guessBtn.disabled = done;
-    el.formMsg.textContent = done ? '' : strikesMsg(sport);
+    el.formMsg.textContent = done ? '' : strikesMsg(stage);
     hideSuggestions();
 
     // Guess history
@@ -306,9 +318,9 @@
     if (!done) setTimeout(() => el.guessInput.focus({ preventScroll: true }), 0);
   }
 
-  function strikesMsg(sport) {
-    const left = strikesLeft(sport);
-    return `${left} ${sportMeta(sport).name} strike${left === 1 ? '' : 's'} left for this sport`;
+  function strikesMsg(stage) {
+    const left = strikesLeft(stage);
+    return `${left} strike${left === 1 ? '' : 's'} left on this stage`;
   }
 
   function renderNextButton(done, i) {
@@ -323,8 +335,7 @@
       el.nextBtn.dataset.action = 'next';
     } else if (!allComplete()) {
       const nextSport = SPORT_ORDER.find((s) => !sportComplete(s));
-      const how = strikesLeft(activeSport) === 0 ? 'struck out' : 'complete';
-      el.nextBtn.textContent = `${sportMeta(activeSport).name} ${how} — On to ${sportMeta(nextSport).ball} ${sportMeta(nextSport).name} →`;
+      el.nextBtn.textContent = `${sportMeta(activeSport).name} complete — On to ${sportMeta(nextSport).ball} ${sportMeta(nextSport).name} →`;
       el.nextBtn.dataset.action = 'sport:' + nextSport;
     } else {
       el.nextBtn.textContent = '🏆 View Daily Results';
@@ -375,12 +386,8 @@
     if (correct) {
       stage.status = 'solved';
       stage.unlocked = unlocked;
-    } else if (sportStrikes(sport) >= MAX_STRIKES) {
-      // 3rd strike for this sport: this stage and every later one are strikeouts.
-      stage.status = 'failed';
-      p.stages.forEach((s, k) => {
-        if (k > i && s.status === 'pending') { s.status = 'failed'; s.skipped = true; }
-      });
+    } else if (wrongCount(stage) >= MAX_STRIKES) {
+      stage.status = 'failed'; // 3rd strike on this stage; the next stage starts fresh
     }
 
     saveProgress(sport);
@@ -405,7 +412,7 @@
     setTimeout(() => {
       el.formMsg.classList.remove('text-amber-300');
       const stage = progress[activeSport].stages[viewIndex[activeSport]];
-      if (!isDone(stage)) el.formMsg.textContent = strikesMsg(activeSport);
+      if (!isDone(stage)) el.formMsg.textContent = strikesMsg(stage);
     }, 1800);
   }
 
@@ -542,7 +549,7 @@
       const cells = progress[sport].stages.map((s, i) => {
         const p = day[sport][i];
         const icon = s.status === 'solved' ? meta.ball : s.status === 'failed' ? '🔴' : '⬜';
-        return `<span title="${escapeHtml((s.unlocked && s.unlocked.answer) || '')}" class="w-9 h-9 inline-flex items-center justify-center rounded-lg ${
+        return `<span title="${escapeHtml((s.unlocked && s.unlocked.answer) || (s.status === 'failed' && p.out && p.out.answer) || '')}" class="w-9 h-9 inline-flex items-center justify-center rounded-lg ${
           s.status === 'solved' ? accent(sport).soft : s.status === 'failed' ? 'bg-red-500/10' : 'bg-white/5'
         } text-lg">${icon}</span>`;
       }).join('');
@@ -672,7 +679,7 @@
       data = { sports: SPORTS_META, players };
       day = {};
       for (const s of SPORT_ORDER) {
-        day[s] = (dayFile[s] || []).map((stage) => ({ ...stage, hints: decodeSecret(stage.hints) }));
+        day[s] = (dayFile[s] || []).map((stage) => ({ ...stage, hints: decodeSecret(stage.hints), out: stage.out ? decodeSecret(stage.out) : null }));
       }
       renderYesterday(dayFile.previous);
     } catch (err) {

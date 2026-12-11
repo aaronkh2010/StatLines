@@ -1,6 +1,6 @@
 # StatLines
 
-Daily sports stat-deduction game: 3 sports × 5 stages, 3 strikes per sport, win the day with 12/15.
+Daily sports stat-deduction game: 3 sports × 5 stages, 3 strikes per stage (each miss unlocks a hint, the answer shows after a strikeout), win the day with 12/15.
 
 ## Play locally
 
@@ -15,7 +15,7 @@ Then open http://localhost:8000. Opening `index.html` directly from disk won't w
 | Path | What it is |
 |---|---|
 | `index.html`, `app.js` | The game (Tailwind via CDN, vanilla JS) |
-| `puzzles/<date>.json` | One published day. Answers/hints are in an obfuscated `secret` field |
+| `puzzles/<date>.json` | One published day. Hints and the strikeout answer are obfuscated; the guess check is a fingerprint lock |
 | `puzzles/index.json` | List of published dates; the app plays today's, or the latest earlier one |
 | `players.json` | Autocomplete names (base list + every mined name, so answers don't stand out) |
 | `pipeline/` | Content pipeline (Python 3.9+, standard library only) |
@@ -57,7 +57,7 @@ The daily job commits to `main`, so run `git pull` before using the pipeline loc
 ## How answers stay hidden
 
 - **Puzzle files** never contain a readable answer. Each stage stores a slow PBKDF2 fingerprint of every accepted name, and the browser checks a guess against it. A correct guess also unlocks the date/team line. Peeking means hashing all ~26,000 autocomplete names per stage: this stops casual cheating, not a determined attacker.
-- **Struck-out answers** appear the next day under "Yesterday's answers": each day's file carries the previous day's answers. That's why only the current day is ever published.
+- **Struck-out answers** show right after the 3rd strike on a stage. Each stage carries its answer in a lightly obfuscated `out` field for this, so someone digging through dev tools can decode it; the fingerprint lock only matters for casual peeking. Each day's file also lists the previous day's answers under "Yesterday's answers".
 - **The candidate pool** is in the repo only as `pipeline/data/pool.json.enc`. The key lives in `pipeline/data/.pool_key` (gitignored, on your Mac) and in the `STATLINES_POOL_KEY` Actions secret. Keep a backup of the key: without it the pool can't be decrypted.
 
 ## Data sources

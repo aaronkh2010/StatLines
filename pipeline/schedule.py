@@ -16,6 +16,8 @@ def stage_payload(c: dict) -> dict:
         "stats": c["stats"],
         "hints": encode_secret(c["hints"]),  # hints only; light obfuscation
         "lock": lock_answer(c["answer"], c["aliases"], c["reveal"]),
+        # Shown after a strikeout on this stage. Obfuscated, not locked.
+        "out": encode_secret({"answer": c["answer"], "reveal": c["reveal"]}),
     }
 
 
@@ -148,7 +150,7 @@ def run(start: date, days: int, cooldown: int, force: bool) -> None:
     for offset in range(days):
         day = start + timedelta(days=offset)
         path = PUZZLE_DIR / f"{day.isoformat()}.json"
-        if path.exists() and not force:
+        if path.exists() and not force and _has_strikeout_answers(path):
             log(f"{day}: already published, skipping (use --force to redo)")
             continue
         if not force and any(c.get("scheduled_for") == day.isoformat() for c in pool.values()):
@@ -180,6 +182,12 @@ def run(start: date, days: int, cooldown: int, force: bool) -> None:
         log(f"{day}: " + " | ".join(f"{s.upper()}: " + ", ".join(c["answer"] for c in picks[s]) for s in SPORTS))
         save_pool(pool)
     _finish(pool, written)
+
+
+def _has_strikeout_answers(path) -> bool:
+    """Files published before strikeout answers existed get rewritten once."""
+    doc = json.loads(path.read_text())
+    return all("out" in st for s in SPORTS for st in doc.get(s, []))
 
 
 def _finish(pool: dict, written: list[str]) -> None:
