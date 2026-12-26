@@ -1,0 +1,792 @@
+{
+ "date": "2026-12-26",
+ "nba": [
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Home game · 2017-18",
+   "stats": [
+    {
+     "label": "PTS",
+     "value": "60"
+    },
+    {
+     "label": "FG",
+     "value": "19-30"
+    },
+    {
+     "label": "3PT",
+     "value": "5-14"
+    },
+    {
+     "label": "FT",
+     "value": "17-18"
+    },
+    {
+     "label": "REB",
+     "value": "10"
+    },
+    {
+     "label": "AST",
+     "value": "11"
+    },
+    {
+     "label": "STL",
+     "value": "4"
+    },
+    {
+     "label": "BLK",
+     "value": "1"
+    },
+    {
+     "label": "MIN",
+     "value": "46"
+    }
+   ],
+   "hints": "dJiLI5iSgUmchBycsFWa0lmbpBycphkIgwiIuMHdlt2YvJFIu9GdzV3bIBSZoRHIy9mZgQWZ5FGbwBSZIJCIsIiLjl2Zh1EIvRmbhxmcPBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "E3p4E8pZ9B/iAeCAVJRAcw==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "adc1ef4ba5c12a4abdb91036b6d78282",
+      "c": "2Jvxc8bW3bj2pZhpfgxYHUauuD9AYB8EGR1KcQGOFzAs8nOhBq2jr/gn+fYlNdZs+H5sjC2XVATehTd5bE0pM0NcyThOBzNB6RqvvjVefTKRT0NCO90="
+     }
+    ]
+   },
+   "out": "=0nI3ATMtQTMxAyVgcrwgMWanFWTg8GZuFGby9EIuMndgcrwggTMwIDIsAzMg4WYKJCI6ICbhVmdlJnIgwiIuVGZyFGSgMXZtFmSiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Home game · 2008-09",
+   "stats": [
+    {
+     "label": "PTS",
+     "value": "11"
+    },
+    {
+     "label": "FG",
+     "value": "4-10"
+    },
+    {
+     "label": "3PT",
+     "value": "2-3"
+    },
+    {
+     "label": "FT",
+     "value": "1-2"
+    },
+    {
+     "label": "REB",
+     "value": "8"
+    },
+    {
+     "label": "AST",
+     "value": "20"
+    },
+    {
+     "label": "STL",
+     "value": "0"
+    },
+    {
+     "label": "BLK",
+     "value": "1"
+    },
+    {
+     "label": "MIN",
+     "value": "39"
+    }
+   ],
+   "hints": "==QXi4CRuIEIlJXYgMHbhlGdp5WagMXaIJCIsIiLzJXZwBXasNEIBxEIlhGdgI3bmBCZllXYsBHIlhkIgwiIuMHZyFmepdFIu9Gdn5WaoNXYXBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "nKzuVZfmG4VWH7vdQ+b+vg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "648635bb351974ec6cd49fc0128c42af",
+      "c": "T3OJ1paiC69GsRo6vF6Z7TTOQteWrp3kATaA4V3dTSuklqgrtVkCMyOqjkBeP2xDQkpp+pygWmJ8NPyCSsuYp1N6wUPBDmijmLEucsgTEH4FurwWTT+8EvHG"
+     }
+    ]
+   },
+   "out": "9JCOwETLzITMgcFI3KMIzRmchpXaXBibvR3ZulGazF2Vg4yc2BytCDSOwAjMgwCOxAich1kIgojIsFWZ2VmciACLiMXa2FGRg42byFmQiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 67 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "value": "30.4"
+    },
+    {
+     "label": "RPG",
+     "value": "11.9"
+    },
+    {
+     "label": "APG",
+     "value": "6.5"
+    },
+    {
+     "label": "SPG",
+     "value": "0.9"
+    },
+    {
+     "label": "BPG",
+     "value": "1.2"
+    },
+    {
+     "label": "FG%",
+     "value": "60.1"
+    },
+    {
+     "label": "3P%",
+     "value": "22.2"
+    },
+    {
+     "label": "FT%",
+     "value": "61.7"
+    }
+   ],
+   "hints": "=0lIuEkLHBSZyFGIzxWYpRXaulGIzlGSiACLi4ycrNWdCBSZltWdhdHbp1EIlhGdgI3bmBCZllXYsBHIlhkIgwiIuMTMwIDIulGI0VnYlRGIBJkTgMXaoBSZkFWbg8Ga3BCZyF2dy9mZgEGIzdSZIJyW",
+   "lock": {
+    "salt": "mWUzjHVIZNfFFpSTVY4r7Q==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "5565ce3a113dc052a1e5a04f52b78a20",
+      "c": "oNT/a1YkE+giymaUFqdkanye0v/+sShrhWhVQsMx4NF+xE7ofE/uO1tfJbt7L06r3lTZh0FqyRqi/Eb9FGQqUXeUvcX43OYV9TVH"
+     }
+    ]
+   },
+   "out": "9JycrNWdCBSZltWdhdHbp1EI3KMI1ITL0IDMyICI6ICbhVmdlJnIgwiIvBXbuV3br9GdlRnbBBycp5mbhl2RiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 79 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "value": "24.7"
+    },
+    {
+     "label": "RPG",
+     "value": "10.0"
+    },
+    {
+     "label": "APG",
+     "value": "2.6"
+    },
+    {
+     "label": "SPG",
+     "value": "1.0"
+    },
+    {
+     "label": "BPG",
+     "value": "2.5"
+    },
+    {
+     "label": "FG%",
+     "value": "52.7"
+    },
+    {
+     "label": "3P%",
+     "value": "33.3"
+    },
+    {
+     "label": "FT%",
+     "value": "77.5"
+    }
+   ],
+   "hints": "==QXi4iQuUEIlJXYgMHbhlGdp5WagMXaIJCIsIiLzJXZwBXasNEIBxEIlhGdgI3bmBCZllXYsBHIlhkIgwiIukTO5EDIulGI0VnYlRGIBJkTgMXaoBSZkFWbg8Ga3BCZyF2dy9mZgIXZ39GcgEGIzdSZIJyW",
+   "lock": {
+    "salt": "QIU29Ot6T3QZ0nqXeNXEKg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "da6ed6102d66adc4b2c2452a9da2f19f",
+      "c": "omeHXsnR6+ZYBpdELuVbKEHYnDPpgAVlAQNGHKxuDxRelso2HspuradlOJ7mCOSN8KzN6YbMf1rtRm+54g=="
+     }
+    ]
+   },
+   "out": "==QfiMnclBHcpx2QgEETgcrwgYDMtUDMwIjIgojIsFWZ2VmciACLiQmbhJnQg42b0xWRiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Wild Card · Rookie Season",
+   "context": "Rookie Season · 73 games",
+   "stats": [
+    {
+     "label": "PPG",
+     "value": "15.1"
+    },
+    {
+     "label": "RPG",
+     "value": "10.9"
+    },
+    {
+     "label": "APG",
+     "value": "0.9"
+    },
+    {
+     "label": "SPG",
+     "value": "0.8"
+    },
+    {
+     "label": "BPG",
+     "value": "1.7"
+    },
+    {
+     "label": "FG%",
+     "value": "44.7"
+    },
+    {
+     "label": "3P%",
+     "value": "0.0"
+    }
+   ],
+   "hints": "dJiLP5SRgUmchBycsFWa0lmbpBycphkIgwiIuMHdhNmYvJEIlRHdvxmchh2QgUGa0BicvZGIkVWehxGcgUGSiACLi4ibvNXYlNHIBJkTgQ3cylmZgMXaoBychdHIzlGa0BCZuFGIyVGduV2YgEGIzdSZIJyW",
+   "lock": {
+    "salt": "p3gHAMjgRDPQTUPQ5iwNLA==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "3bfb6f51e58658b4b876e04fe459bfe4",
+      "c": "hIoEMRnLUT/cV/n8mdVHL+QEi3QuD1+eFzrQYX5gvEDWiFkCIQXavlpp7sAK/YGlBvQ1FCcT/8sVcgSBAzVTGuh7k0RcrcvLT++oknawJPYgJw=="
+     }
+    ]
+   },
+   "out": "==QfiMHdhNmYvJEIlRHdvxmchh2Qgcrwg42bzFWZzBSZpt2bvJHI1ATL0ADMyICI6ICbhVmdlJnIgwiIy9mZht2TgE2al1WRiAiOiIXZ3NnbhJye"
+  }
+ ],
+ "mlb": [
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Road game · 2010",
+   "stats": [
+    {
+     "label": "AB",
+     "value": "5"
+    },
+    {
+     "label": "H",
+     "value": "4"
+    },
+    {
+     "label": "HR",
+     "value": "3"
+    },
+    {
+     "label": "2B",
+     "value": "0"
+    },
+    {
+     "label": "TB",
+     "value": "13"
+    },
+    {
+     "label": "RBI",
+     "value": "7"
+    },
+    {
+     "label": "R",
+     "value": "3"
+    },
+    {
+     "label": "BB",
+     "value": "0"
+    }
+   ],
+   "hints": "==QXi4yQuMFIlJXYgMHbhlGdp5WagMXaIJCIsIiLz5WYpRmbJBCZuFGblZXZsNEIlhGdgI3bmBCZllXYsBHIlhkIgwiIuMHbhl3bSBSe0l2QgMXYz5WYLBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "WMJjttn+hkpbjb9ILWKi+g==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "e0aa0ff417067eea9f474139355d3076",
+      "c": "lskEuUhMmw4cZnW8qwT8C/Vls2Q8gl6d2nFLexY23F0ZGV+XDyVKSMVicYTdYTLOdgJu3eWw7E6uw93EOPZYYKOgwZJ381WiEuXiHbI="
+     }
+    ]
+   },
+   "out": "=0nIzxWY59mUgkHdpNEIzF2cuF2SgAEI3KMIwEDMyACL3EDIwV2UiAiOiwWYlZXZyJCIsIybvh2Qg82bT1ibph2UiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Road game · 2020",
+   "stats": [
+    {
+     "label": "AB",
+     "value": "5"
+    },
+    {
+     "label": "H",
+     "value": "4"
+    },
+    {
+     "label": "HR",
+     "value": "2"
+    },
+    {
+     "label": "2B",
+     "value": "2"
+    },
+    {
+     "label": "TB",
+     "value": "12"
+    },
+    {
+     "label": "RBI",
+     "value": "7"
+    },
+    {
+     "label": "R",
+     "value": "4"
+    },
+    {
+     "label": "BB",
+     "value": "0"
+    }
+   ],
+   "hints": "==QXi4yQu4EIlJXYgMHbhlGdp5WagMXaIJCIsIiLz5Wa3RFIhR3bzVmbulWTgUGa0BicvZGIkVWehxGcgUGSiACLi4CevNFIlRXaodFIvdWYjlGaDBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "aOc3BR1b0HukisYbkgJm9w==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "fed04f8a7c0f49c2049efac028b062ee",
+      "c": "YcJ3GjzICmiPufMn0vX954G0IGurHHl+Kn6qCjuhxjAiMLtzgR+OnjZaRtfLXC1Vofop8B9bxYq7hyz2woGnuBmyfCWGIy2h2MM="
+     }
+    ]
+   },
+   "out": "=0nI492UgUGdph2Vg82ZhNWaoNEIABytCDCMyAjMgwiNyACb1pkIgojIsFWZ2VmciACLioXdyNEIu92csVmTiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 157 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "value": ".311"
+    },
+    {
+     "label": "HR",
+     "value": "62"
+    },
+    {
+     "label": "RBI",
+     "value": "131"
+    },
+    {
+     "label": "R",
+     "value": "133"
+    },
+    {
+     "label": "SB",
+     "value": "16"
+    },
+    {
+     "label": "OBP",
+     "value": ".425"
+    },
+    {
+     "label": "SLG",
+     "value": ".686"
+    },
+    {
+     "label": "OPS",
+     "value": "1.111"
+    }
+   ],
+   "hints": "dJiLK5SQgUmchBycsFWa0lmbpBycphkIgwiIuMXZltmbhlFIrJ3bZBydl5EIlhGdgI3bmBCZllXYsBHIlhkIgwiIu42bzFWZzBCdhhGdgMnb1JHIl12boBibpBycy9mah1GIlhGdgQWZsBSZIJyW",
+   "lock": {
+    "salt": "lABO1G1k0ar2kYOncMIQcQ==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "b71a642f89761b12785aea5019ad92ad",
+      "c": "ZJrggz0W3yGCYNt+BunF5tRSSZNK+vxfy9I7w6JvuJQ3uBzBXaxk1xLbC2Rik1DTZNoZ/CQp3RmJOk3bKF5b"
+     }
+    ]
+   },
+   "out": "9JyclV2auFWWgsmcvlFI3VmTgcrwgIjMwIjIgojIsFWZ2VmciACLiU2ZkVnSg42byFWQiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 154 games",
+   "stats": [
+    {
+     "label": "AVG",
+     "value": ".319"
+    },
+    {
+     "label": "HR",
+     "value": "41"
+    },
+    {
+     "label": "RBI",
+     "value": "112"
+    },
+    {
+     "label": "R",
+     "value": "108"
+    },
+    {
+     "label": "SB",
+     "value": "30"
+    },
+    {
+     "label": "OBP",
+     "value": ".391"
+    },
+    {
+     "label": "SLG",
+     "value": ".595"
+    },
+    {
+     "label": "OPS",
+     "value": ".986"
+    }
+   ],
+   "hints": "==QXi4iQuIFIlJXYgMHbhlGdp5WagMXaIJCIsIiLzJXZ3VmcCBSZltWdhdHbp1EIlhGdgI3bmBCZllXYsBHIlhkIgwiIuE0UVBibpBiby9mYgMXY3BCZuFGI3ADMyAibpBCZlRXdiVGZg8Ga3BiclRGbllmZ0V3bgEGIzdSZIJyW",
+   "lock": {
+    "salt": "cyZ8l4B0UDRMvNUESKo08g==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "2abad29c98af378bdf80399b10648542",
+      "c": "5drpmN0W1k86HidFCCt0ewyT9rKRSQahIlZOA+zhLrn7uvG7A4Lfriig8NcwkNIiyrGOOVT28uyMlD3rxrdN"
+     }
+    ]
+   },
+   "out": "9JycyV2dlJnQgUWZrVXY3xWaNBytCDiMxAjMiAiOiwWYlZXZyJCIsIib1FmcCBibhlnUiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Wild Card · Postseason Game",
+   "context": "2020 World Series · Road game",
+   "stats": [
+    {
+     "label": "AB",
+     "value": "5"
+    },
+    {
+     "label": "H",
+     "value": "2"
+    },
+    {
+     "label": "HR",
+     "value": "2"
+    },
+    {
+     "label": "2B",
+     "value": "0"
+    },
+    {
+     "label": "RBI",
+     "value": "3"
+    },
+    {
+     "label": "R",
+     "value": "2"
+    },
+    {
+     "label": "BB",
+     "value": "0"
+    }
+   ],
+   "hints": "=0lIuwkLCBSZyFGIzxWYpRXaulGIzlGSiACLi4yc5FmUgkXYCBSYw1WYUBSZoRHIy9mZgQWZ5FGbwBSZIJCIsIiLzJXZnR2bEByclxWZn5WQgM3bMBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "8KGu7INn1OZesIai64eZGw==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "ad52a8403e129c8605951a5a29fa19d4",
+      "c": "6V2ooGV5S8IvFxkWAVGA7ppLbDS2W/wxsayapEhyDphM7rUO6cvS6KqSDSQzwuC5xage790elj5iiR9zhjfeMD050WfjJNCJooDLC1/6V9k4bAWwDIfKNvuWAnl8GHmaIW4="
+     }
+    ]
+   },
+   "out": "=0nIzJXZnR2bEByclxWZn5WQgM3bMBCQgcrwgMXZpJXZTBCZsJ3bXBCMyAjMgcrwgAjMwIDIsEjMgQ3YPJCI6ICbhVmdlJnIgwiIld3bMBibvRmbhJnQiAiOiIXZ3NnbhJye"
+  }
+ ],
+ "nfl": [
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Week 4 · Home game · 2018",
+   "stats": [
+    {
+     "label": "C/ATT",
+     "value": "26/33"
+    },
+    {
+     "label": "PASS YDS",
+     "value": "465"
+    },
+    {
+     "label": "PASS TD",
+     "value": "5"
+    },
+    {
+     "label": "INT",
+     "value": "0"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "7"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "0"
+    }
+   ],
+   "hints": "=0lIuckLKBSZyFGIzxWYpRXaulGIzlGSiACLi4yctFmUgMXZsV2ZuFEIz9GTgUGa0BicvZGIkVWehxGcgUGSiACLi4ycn5WarlmVgEGdvNXZu5WaNBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "AKs+s5MOsNve8845Azcg3w==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "23d97afffb4b50fc20177c1e59268f76",
+      "c": "dzjeNGfqDbyGKnlORK3ix82PZ7tK9uqXtG0BOZB/GL7dale7Y818+e3SDc5CickTEInHmo4ohflOvHLhId+78uw6QoBiCueOaz0="
+     }
+    ]
+   },
+   "out": "=0nIzdmbptWaWBSY092cl5mbp1EIuMndgcrwgQDIrVWZXBCOxAjMiAiOiwWYlZXZyJCIsIiZm92RgQWZyFmSiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Single Game Box Score",
+   "context": "Regular Season · Week 16 · Home game · 2018",
+   "stats": [
+    {
+     "label": "C/ATT",
+     "value": "35/49"
+    },
+    {
+     "label": "PASS YDS",
+     "value": "471"
+    },
+    {
+     "label": "PASS TD",
+     "value": "4"
+    },
+    {
+     "label": "INT",
+     "value": "1"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "1"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "0"
+    }
+   ],
+   "hints": "=0lIuYkLOBSZyFGIzxWYpRXaulGIzlGSiACLi4yclx2ZhVEIhlGawxWZkFGbphGUgUGa0BicvZGIkVWehxGcgUGSiACLi4ycuFGelRFIu9GdzV3bIBSZoRHIzF2dgQnbl52bwB3bgUGaUJyW",
+   "lock": {
+    "salt": "KSJ6lg9JQ3XFhNhgJa7vWw==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "9139b5d21ea3975cc976e6bc1a17cde8",
+      "c": "Tc67+GqYpjw+M3K/PqaWHdMKRXRR6qiyqEh7cLjDConDT4wsDOrvrKheEwaGjV7uA48FpqqT98ps8LRkfXcVIO8gO+5VqMXg"
+     }
+    ]
+   },
+   "out": "9JycuFGelRFIu9GdzV3bIBiLzZHI3KMI2EDIrVWZXBCOxAjMiAiOiwWYlZXZyJCIsIyclx2bGByajlmTiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 17 games",
+   "stats": [
+    {
+     "label": "GP",
+     "value": "17"
+    },
+    {
+     "label": "REC",
+     "value": "128"
+    },
+    {
+     "label": "TGT",
+     "value": "184"
+    },
+    {
+     "label": "REC YDS",
+     "value": "1,809"
+    },
+    {
+     "label": "YPR",
+     "value": "14.1"
+    },
+    {
+     "label": "REC TD",
+     "value": "8"
+    }
+   ],
+   "hints": "==QXi4iSuoEIlJXYgMHbhlGdp5WagMXaIJCIsIiLzdmbptWaWBSY092cl5mbp1EIlhGdgI3bmBCZllXYsBHIlhkIgwiIuAjMwIDIulGIrNWawBCZuV3by1CdzFDIhBychdHIk5WYgU1UMBCdhBCbsFmYgU2ZlxGbvNGIkVWehxGcg8Ga3BiclZXalNWZyBSZkl2dgEGIzdSZIJyW",
+   "lock": {
+    "salt": "nZXf73Fapa0X1gLPf4p8UA==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "405b281ee63ed44e050eed3fe2960468",
+      "c": "wLOYrg61npe6P2pPf2kfLSiVm+nGox1eXqe3lvX+HabFky3B5KAFVX69Bx/hgtx2wOsSO0ecQ6qAf1xdmEFKU3gg7aEb"
+     }
+    ]
+   },
+   "out": "9Jycn5WarlmVgEGdvNXZu5WaNBytCDiMyAjMiAiOiwWYlZXZyJCIsIibvNnclZmZlpEIulGdzVnSiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Full Season Statline",
+   "context": "Regular Season · 16 games",
+   "stats": [
+    {
+     "label": "GP",
+     "value": "16"
+    },
+    {
+     "label": "REC",
+     "value": "116"
+    },
+    {
+     "label": "TGT",
+     "value": "142"
+    },
+    {
+     "label": "REC YDS",
+     "value": "1,005"
+    },
+    {
+     "label": "YPR",
+     "value": "8.7"
+    },
+    {
+     "label": "REC TD",
+     "value": "4"
+    }
+   ],
+   "hints": "=0lIu0kLDBSZyFGIzxWYpRXaulGIzlGSiACLi4ycyVGa05WYQBSYulGbvJXYDBSZoRHIy9mZgQWZ5FGbwBSZIJCIsIiL3EDMyAibpByajlGcgQmb19mctQ3cxASYgMXY3BCZuFGIkJ3bm5WY0NFI0FGIsxWYiBSZnVGbs92YgQWZ5FGbwBybodHIrNWYiByZulmbuVncgEGIzdSZIJyW",
+   "lock": {
+    "salt": "GWzfsTRlao4OiICOozWSMg==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "e788b534a782dd705bb290df344c6882",
+      "c": "6BoM35Czwjt1HQxu8R/yVY7ftCqANmegeHVjM0RHo2ear7LceEAAR8V6pfkU+0tF2Yycnnhn2uPUqInJLm3x3h6oQs1XfwqG"
+     }
+    ]
+   },
+   "out": "9JycyVGa05WYQBSYulGbvJXYDBytCDSOxAjMiAiOiwWYlZXZyJCIsISelJnZmF2Qj1EIuFWa0NXayh2QiAiOiIXZ3NnbhJye"
+  },
+  {
+   "type": "Wild Card · Career Totals",
+   "context": "Regular-season career · 10 seasons",
+   "stats": [
+    {
+     "label": "GP",
+     "value": "139"
+    },
+    {
+     "label": "CAR",
+     "value": "2095"
+    },
+    {
+     "label": "RUSH YDS",
+     "value": "8,474"
+    },
+    {
+     "label": "YPC",
+     "value": "4.0"
+    },
+    {
+     "label": "RUSH TD",
+     "value": "65"
+    },
+    {
+     "label": "REC",
+     "value": "210"
+    },
+    {
+     "label": "REC YDS",
+     "value": "1,339"
+    }
+   ],
+   "hints": "==QXi4STucFIlJXYgMHbhlGdp5WagMXaIJCIsIiLz5WZ2FmUgUmcv1Wa0xWYCBSZoRHIy9mZgMXZtF2ZgQ3cv1GIlhGdgQWZ5FGbwBSZIJCIsIiLzADMyAibpByajlGcgQmb19mctQ3cxASYgMXY3BCZuFGIp1WYp1EI0FGIsxWYiBSZnVGbs92YgQWZ5FGbwBybodHIrNWYiByZulmbuVncgEGIzdSZIJyW",
+   "lock": {
+    "salt": "JG9iGW3K5Ea9HTG1OclPGw==",
+    "iter": 200000,
+    "keys": [
+     {
+      "h": "f6a43efd363aed12779437e2e035280d",
+      "c": "1/oL+R64j1OZJo3bTqTcHVNNNtW59fqvOaoRXCEdFNJuggzZyMsNJizFy/oSJ8NMWGfIOxZZDJ0cnYzz"
+     }
+    ]
+   },
+   "out": "9JyMxAjMTCo40ADMyAiclVmchNkIgojIsFWZ2VmciACLiUWZoF2Rj1EIzlGbsl2ViAiOiIXZ3NnbhJye"
+  }
+ ],
+ "previous": {
+  "date": "2026-12-25",
+  "nba": [
+   {
+    "answer": "DeMarcus Cousins",
+    "reveal": "Dec 20, 2016 · vs. Portland Trail Blazers · W 126-121"
+   },
+   {
+    "answer": "Shareef Abdur-Rahim",
+    "reveal": "Nov 23, 2001 · vs. Detroit Pistons · W 106-99"
+   },
+   {
+    "answer": "Vince Carter",
+    "reveal": "2006-07 · New Jersey Nets"
+   },
+   {
+    "answer": "Jonas Valanciunas",
+    "reveal": "2020-21 · Memphis Grizzlies"
+   },
+   {
+    "answer": "LeBron James",
+    "reveal": "2016-17 Playoffs · Cleveland Cavaliers"
+   }
+  ],
+  "mlb": [
+   {
+    "answer": "Jake Arrieta",
+    "reveal": "Aug 30, 2015 · @ Los Angeles Dodgers · No-hitter"
+   },
+   {
+    "answer": "Pedro Martínez",
+    "reveal": "May 12, 1999 · vs. Seattle Mariners"
+   },
+   {
+    "answer": "Jim Edmonds",
+    "reveal": "2004 · St. Louis Cardinals"
+   },
+   {
+    "answer": "Scott Rolen",
+    "reveal": "2004 · St. Louis Cardinals"
+   },
+   {
+    "answer": "Dave Parker",
+    "reveal": "Career 1973–1991"
+   }
+  ],
+  "nfl": [
+   {
+    "answer": "Mitchell Trubisky",
+    "reveal": "2018 Week 4 · vs. Tampa Bay Buccaneers"
+   },
+   {
+    "answer": "Matt Cassel",
+    "reveal": "2010 Week 10 · @ Denver Broncos"
+   },
+   {
+    "answer": "Ahman Green",
+    "reveal": "2003 · Green Bay Packers"
+   },
+   {
+    "answer": "Puka Nacua",
+    "reveal": "2025 · Los Angeles Rams"
+   },
+   {
+    "answer": "Jordan Love",
+    "reveal": "2025 Wild Card Round · @ Chicago Bears"
+   }
+  ]
+ }
+}
